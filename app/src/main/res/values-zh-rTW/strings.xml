@@ -37,9 +37,22 @@
     <string name="qr_copy_description">複製到剪貼簿</string>
     <string name="qr_icon_description">圖示</string>
     <string name="qr_share_description">分享</string>
-    <string name="qr_wifi_title">連線至此 Wi-Fi 網路</string>
+    <string name="qr_no_app_available_for_action">沒有應用程式可處理此動作</string>
+    <string name="qr_address_title">新增聯絡人</string>
+    <string name="qr_address_content_description">新增聯絡人</string>
+    <string name="qr_calendar_title">把活動加入日曆</string>
+    <string name="qr_calendar_content_description">將此活動新增至日曆</string>
     <string name="qr_dpp_description">設定此裝置</string>
+    <string name="qr_email_title">傳送新電子郵件</string>
+    <string name="qr_sms_title">傳送新簡訊</string>
+    <string name="qr_sms_content_description">傳送新簡訊至指定收件者</string>
+    <string name="qr_tel_title">撥打電話號碼</string>
+    <string name="qr_tel_content_description">撥打電話號碼</string>
     <string name="qr_text">文字</string>
+    <string name="qr_uri_title">開啟 URL</string>
+    <string name="qr_uri_content_description">使用適當的應用程式（若支援）開啟此 URL</string>
+    <string name="qr_wifi_title">連線至此 Wi-Fi 網路</string>
+    <string name="qr_wifi_content_description">新增此 Wi-Fi 網路至已知網路清單並將裝置連線至該網路</string>
     <string name="title_activity_settings">設定</string>
     <string name="general_header">一般</string>
     <string name="photos_header">相片</string>
@@ -64,6 +77,7 @@
     <string name="photo_ffc_mirror_summary">儲存預覽中顯示的前置鏡頭相片</string>
     <string name="video_stabilization_title">啟用影片防震</string>
     <string name="video_stabilization_summary">在可用時啟用影片防震以減少錄影時的相機震動</string>
+    <string name="video_mirror_mode_title">啟用視訊鏡像</string>
     <string name="processing_title">處理中</string>
     <string name="processing_info">在相片模式中，使用 ZSL 模式時，將僅考量預設值和關閉值。對於影片模式，將僅考量預設值、關閉值和快速值。</string>
     <string name="edge_mode_title">銳利化</string>
@@ -119,6 +133,7 @@
     <string name="error_do_not_disturb_mode_enabled">零打擾模式已啟用，請將其停用並重新開啟應用程式。</string>
     <string name="error_unknown_recoverable">發現可復原的未知錯誤，請向開發人員回報。</string>
     <string name="error_unknown_critical">發現未預期的未知錯誤，請向開發人員回報。</string>
+    <string name="error_no_cameras_available">未在設備上找到相機，無法啟動應用程式。</string>
     <string name="gesture_action_shutter">快門</string>
     <string name="gesture_action_zoom">縮放</string>
     <string name="gesture_action_volume">音量</string>
@@ -132,4 +147,7 @@
     <string name="camera_mode_photo">相片</string>
     <string name="camera_mode_video">影片</string>
     <string name="camera_mode_qr">掃描</string>
+    <string name="video_mirror_mode_off">關閉</string>
+    <string name="video_mirror_mode_on">開啟</string>
+    <string name="video_mirror_mode_on_ffc_only">僅前鏡頭</string>
 </resources>
