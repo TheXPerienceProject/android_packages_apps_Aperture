@@ -110,6 +110,8 @@ class CameraViewModel(application: Application) : ApertureViewModel(application)
     // Camera sounds
     val cameraSoundsUtils = CameraSoundsUtils(preferencesRepository)
 
+    val isOplusSuperSteadyEnabled = overlaysRepository.enableOplusVideoStabilization
+
     // Orientation
     private val orientation = callbackFlow {
         val orientationEventListener = object : OrientationEventListener(applicationContext) {

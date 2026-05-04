@@ -141,4 +141,9 @@ class OverlaysRepository(private val context: Context) {
             it.getStringArray(id)
         }.getOrNull()
     } ?: context.resources.getStringArray(id)
+
+    /**
+     * @see R.bool.enable_oplus_video_stabilization
+     */
+    val enableOplusVideoStabilization = getBoolean(R.bool.enable_oplus_video_stabilization)
 }
